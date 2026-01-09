@@ -1,0 +1,17 @@
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    .sr-report,
+    .sr-report * {
+        visibility: visible;
+    }
+
+    .sr-report {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+    }
+}

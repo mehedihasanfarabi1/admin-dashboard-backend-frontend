@@ -1,0 +1,138 @@
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  
+  .voucher-print-section,
+  .voucher-print-section * {
+    visibility: visible;
+  }
+  
+  .voucher-print-section {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+  
+  .voucher-card {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    border: 2px solid #000 !important;
+    margin: 10px 0;
+  }
+  
+  .voucher-table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+  }
+  
+  .voucher-table th,
+  .voucher-table td {
+    border: 1px solid #000 !important;
+    padding: 5px !important;
+    font-size: 12px !important;
+  }
+  
+  .voucher-header {
+    border-bottom: 2px solid #000 !important;
+  }
+  
+  .signature-line {
+    border-top: 1px solid #000 !important;
+    width: 150px;
+    margin: 0 auto;
+    padding-top: 25px;
+  }
+}
+
+.voucher-card {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.voucher-card:last-child {
+  margin-bottom: 0;
+}
+
+.voucher-header {
+  text-align: center;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #007bff;
+}
+
+.voucher-header h4 {
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.voucher-header h5 {
+  color: #007bff;
+  font-weight: 600;
+}
+
+.voucher-info {
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #e9ecef;
+}
+
+.voucher-table th {
+  background-color: #007bff !important;
+  color: white !important;
+  font-weight: 600;
+  text-align: center;
+}
+
+.voucher-table tfoot {
+  background-color: #e9ecef !important;
+  font-weight: bold;
+}
+
+.signature-section {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px dashed #6c757d;
+}
+
+.print-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  z-index: 9999;
+  min-width: 200px;
+  text-align: center;
+}
+
+/* Page breaks for printing */
+@media print {
+  .voucher-card:first-child {
+    page-break-after: always;
+  }
+  
+  @page {
+    margin: 15mm;
+  }
+  
+  body {
+    margin: 0;
+    color: #000;
+    background-color: #fff;
+  }
+}

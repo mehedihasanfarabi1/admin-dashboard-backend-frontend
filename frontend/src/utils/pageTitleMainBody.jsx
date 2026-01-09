@@ -1,0 +1,31 @@
+
+const pageTitleMainBodyTop = {
+  "/admin": "Dashboard",
+  "/admin/app-settings": "App Setting",
+  "/admin/products": "Product List",
+  "/admin/products/new": "Add Product",
+  "/admin/categories/new": "Add Category",
+  "/admin/translations": "Translations",
+  "/admin/translations/new": "Add Translations",
+  "/admin/product-types": "Product Type",
+  "/admin/categories": "Categories",
+  "/admin/bag-types": "Bag Types",
+  "/admin/general-settings": "General Setting",
+  "/admin/users/roles": "Roles",
+  "/admin/users": "Users",
+  "/admin/permissions": "Permissions",
+  "/admin/companies": "Company List",
+  "/admin/companies/new": "Company Create",
+  "/admin/business-types": "Business Types List",
+  "/admin/business-types/new": "Business Types Create",
+  "/admin/factories": "Factory",
+  "/admin/factories/new": "Factory Create",
+  "/admin/account_setting/heads": "Head List",
+  "/admin/account_setting/heads/new": "Head Create",
+  "/admin/account_setting/subheads": "Subhead List",
+  "/admin/account_setting/subheads/new": "Subhead Create",
+  "/admin/account_setting/custom_account": "Custom Account List",
+  "/admin/account_setting/custom_account/new": "Custom Account Create",
+};
+
+export default pageTitleMainBodyTop;

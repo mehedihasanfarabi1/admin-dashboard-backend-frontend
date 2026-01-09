@@ -1,0 +1,129 @@
+:root {
+  --primary-color: #046dff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif, 'Tiro Bangla';
+}
+
+[lang="en"] {
+  font-family: 'Roboto', monospace;
+}
+
+[lang="bn"] {
+  font-family: 'Tiro Bangla', serif;
+}
+
+/* Table header example */
+.table thead tr.custom-header {
+  background-color: #0dcaf0 !important;
+  color: #fff !important;
+}
+
+.react-select__control {
+  min-width: 200px !important;
+  /* prevent collapse */
+}
+
+.react-select__input input {
+  min-width: 100px !important;
+}
+
+.react-select__value-container {
+  padding: 0 8px !important;
+}
+
+.form-control {
+  border-radius: 3px;
+}
+
+.form-select {
+  border-radius: 3px;
+}
+
+.btn-xs {
+  padding: 2px 6px !important;
+  font-size: 12px !important;
+}
+
+/* Actionbar and filter bar position start css */
+/* Entire page wrapper */
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top sticky area (ActionBar + Filters) */
+.sticky-top-area {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  padding-bottom: 0px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Action bar */
+.action-bar {
+  position: sticky;
+  top: 0;
+  z-index: 110;
+  background: #fff;
+  padding: 0px 0;
+}
+
+/* Filter bar just below action bar */
+.filter-bar {
+  position: sticky;
+  top: 50px;
+  /* ActionBar height */
+  z-index: 105;
+  background: #fff;
+  padding: 0px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Scrollable table area */
+.table-scroll-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: auto;
+  /* max-height: calc(100vh - 180px); */
+  max-height: calc(100dvh - 200px);
+}
+
+/* Sticky table header */
+.table-scroll-wrapper thead th {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #cfe2ff;
+  /* bootstrap primary */
+  color: rgb(0, 0, 0);
+}
+
+/* Smooth scrolling */
+.table-scroll-wrapper {
+  scrollbar-width: thin;
+}
+
+/* 🔥 MOBILE FIX */
+@media (max-width: 768px) {
+  .table-scroll-wrapper {
+    max-height: none;
+    overflow-y: visible;
+  }
+
+  .table-scroll-wrapper thead th {
+    position: static;
+  }
+}
+
+/* Actionbar and filter bar position end css */
+
+.form-label-sm {
+  font-size: 0.85rem;
+  font-weight: 500; /* optional */
+}

@@ -1,0 +1,32 @@
+/* SessionList.css */
+.table-selected {
+  background-color: rgba(13, 110, 253, 0.1) !important;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.badge {
+  font-size: 0.75em;
+  padding: 0.35em 0.65em;
+}
+
+.card.border-start {
+  border-left-width: 4px !important;
+}
+
+.btn-group-sm > .btn {
+  padding: 0.25rem 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .table-responsive {
+    font-size: 0.85rem;
+  }
+  
+  .btn-group {
+    flex-wrap: wrap;
+  }
+}

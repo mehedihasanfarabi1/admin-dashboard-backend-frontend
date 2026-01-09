@@ -1,0 +1,93 @@
+.sidebar {
+  background: #fdfdfd;
+  border-right: 1px solid #000;
+  width: 250px;
+  transition: all 0.3s ease;
+  position: fixed; 
+  top: 0;            
+  left: 0;
+  bottom: 0;    
+  overflow-y: auto; 
+  z-index: 1050;
+}
+
+/* Collapsed / Expanded width */
+.sidebar.collapsed { width: 120px; }
+.sidebar.expanded { width: 250px; }
+
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+
+.sidebar li {
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: black;
+  cursor: pointer;
+  white-space: nowrap;
+  text-transform: capitalize;
+  position: relative;
+}
+
+.sidebar li.active { color: var(--primary-color); }
+.sidebar li.active i { color: var(--primary-color); }
+
+.menu-label {
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+/* Collapsed state: hide full label */
+.sidebar.collapsed li .menu-label {
+  display: inline-block; /* short label always visible */
+  font-size: 13px;
+}
+
+/* Tooltip for collapsed sidebar */
+.tooltip {
+  display: none;
+  position: absolute;
+  left: 90px; /* sidebar width + margin */
+  top: 50%;
+  transform: translateY(-50%);
+  background: #333;
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+  z-index: 2000;
+}
+
+.sidebar.collapsed li:hover .tooltip {
+  display: block;
+}
+
+.submenu { padding-left: 10px; }
+
+/* Custom Scrollbar */
+.sidebar::-webkit-scrollbar { width: 6px; }
+.sidebar::-webkit-scrollbar-track { background: transparent; }
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.3);
+  border-radius: 3px;
+}
+.sidebar::-webkit-scrollbar-thumb:hover { background-color: rgba(0,0,0,0.5); }
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .sidebar {
+    top: 0;
+    transform: translateX(-100%);
+  }
+  .sidebar.show { transform: translateX(0); }
+
+  .overlay.active {
+    display: block;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.3);
+    z-index: 1040;
+  }
+}

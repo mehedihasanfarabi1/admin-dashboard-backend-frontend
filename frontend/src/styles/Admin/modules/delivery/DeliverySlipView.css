@@ -1,0 +1,50 @@
+/* Hide items for screen only */
+.no-print {
+  display: block;
+}
+
+/* PRINT MODE */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  .print-container,
+  .print-container * {
+    visibility: visible !important;
+  }
+
+  .print-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+}
+
+/* Slip Box Design */
+.slip-box {
+  /* border: 0.1px solid #727272; */
+  padding: 15px;
+  background: #fff;
+}
+
+/* Signature Line */
+.sig-line {
+  border-top: 2px dotted #000;
+  height: 1px;
+  width: 70%;
+  margin:5px auto ;
+}
+
+/* Table */
+.slip-table td {
+  padding: 7px !important;
+  font-size: 14px;
+}
